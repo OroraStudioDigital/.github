@@ -21,5 +21,4 @@ Nos applications reposent principalement sur Laravel et React. Pour le e-commerc
 Un projet, une question ?
 
 - Site : [ororastudio.fr](https://www.ororastudio.fr/)
-- E-mail : [hello@ororastudio.fr](mailto:hello@ororastudio.fr)
 - Visio : [prendre rendez-vous](https://calendly.com/jordan-orora-studio/appel-visioconference)
